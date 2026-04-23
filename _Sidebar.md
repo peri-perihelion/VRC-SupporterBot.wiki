@@ -4,4 +4,6 @@
     * [Github](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/Github-Setup)
     * [VRChat](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/VRChat-Setup)
   * [Customization](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/Customization)
-  * [Automation](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/Automation)
+  * Automation
+    * [Windows](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/Windows-Automation)
+    * [Linux](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/Linux-Automation)
