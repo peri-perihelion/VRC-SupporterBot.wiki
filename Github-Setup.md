@@ -9,7 +9,7 @@ Next, open the page to create a new [Fine-grained Personal Access Token](https:/
 
 Before you generate the token, scroll down, and give it Gist permission. <br>
 ![A screenshot of giving a token Gist permissions](https://github.com/peri-perihelion/VRC-SupporterBot/blob/master/images/wiki/github/permissions.png)
-<br>No other permissions are required or used by this program. Only Gists.
+<br>*No other permissions are required or used by this program. Only Gists.*
 
 Once you've created it, copy the token,<br>
 ![A screenshot of copying a personal access token](https://github.com/peri-perihelion/VRC-SupporterBot/blob/master/images/wiki/github/copying-token.png)
