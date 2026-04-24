@@ -1,5 +1,5 @@
 * [Home](https://github.com/peri-perihelion/VRC-SupporterBot/wiki)
-  * Setup
+  * [Setup](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/Setup)
     * Discord
       * [Bot Setup](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/Discord-Setup)
       * [Finding IDs](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/Discord-IDs)
