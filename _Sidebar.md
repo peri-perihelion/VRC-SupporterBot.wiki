@@ -1,7 +1,7 @@
 * [Home](https://github.com/peri-perihelion/VRC-SupporterBot/wiki)
   * Setup
     * Discord
-      * [Bot Setup](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/Discord-Bot)
+      * [Bot Setup](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/Discord-Setup)
       * [Finding IDs](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/Discord-IDs)
     * [Github](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/Github-Setup)
     * [VRChat](https://github.com/peri-perihelion/VRC-SupporterBot/wiki/VRChat-Setup)
